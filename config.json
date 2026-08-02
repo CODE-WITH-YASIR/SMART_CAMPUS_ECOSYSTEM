@@ -1,0 +1,49 @@
+{
+  "app_name": "AI Smart Campus Ecosystem",
+  "tagline": "Intelligent Decision Support System",
+  "version": "2.0.0",
+  "author": "Yasir",
+  "model_dir": "models",
+  "models": {
+    "student_performance": {
+      "model_file": "STUDENT_PERFORMANCE.pkl",
+      "columns_file": "STUDENT_PERFORMANCE_columns.pkl"
+    },
+    "dropout_risk": {
+      "model_file": "dropout_prediction.pkl",
+      "columns_file": "dropout_prediction_columns.pkl"
+    },
+    "complaint_priority": {
+      "model_file": "COMPLAINT.pkl",
+      "columns_file": "COMPLAINT_columns.pkl"
+    },
+    "electricity_usage": {
+      "model_file": "ELECTRICITY_USAGE.pkl",
+      "columns_file": "ELECTRICITY_USAGE_columns.pkl"
+    },
+    "hostel_recommendation": {
+      "model_file": "HOSTEL_RECOMMENDATION.pkl",
+      "columns_file": "HOSTEL_RECOMMENDATION_columns.pkl"
+    },
+    "hostel_satisfaction": {
+      "model_file": "HOSTEL_STATISFACTION.pkl",
+      "columns_file": "HOSTEL_STATISFACTION_COLUMN.pkl"
+    },
+    "mess_demand": {
+      "model_file": "MESS_DEMEND.pkl",
+      "columns_file": "MESS_DEMEND_columns.pkl"
+    },
+    "library_recommendation": {
+      "model_file": "LIBRARY_RECOMMENDATION.pkl",
+      "columns_file": "LIBRARY_RECOMMENDATION_COLUMN.pkl"
+    },
+    "placement_probability": {
+      "model_file": "PLACEMENT_PROBABILITY.pkl",
+      "columns_file": "PLACEMENT_PROBABILITYcolumns.pkl"
+    },
+    "expected_salary": {
+      "model_file": "EXPECTED_SALARY.pkl",
+      "columns_file": "EXPECTED_SALARY_columns.pkl"
+    }
+  }
+}
